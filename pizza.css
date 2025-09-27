@@ -1,0 +1,53 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+.section {
+  background-color: red;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  padding: 50px 40px;
+}
+.header_right {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+}
+.main {
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+}
+.title {
+  width: 55%;
+  font-size: 96px;}
+.description {
+  color: white;
+  padding-top: 20px;
+font-size: 24px;
+}
+
+.button {
+  color: white;
+  margin-top: 60px;
+  padding: 15px;
+  background-color: brown;
+  border-radius: 25px;
+  border: none;
+  font-size: 20px;
+}
+.link{text-decoration: none;
+color: white;}
+
+.pizza_img {
+  width: 335px;
+  height: 335px;
+  padding: 30px;
+}
